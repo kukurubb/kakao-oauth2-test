@@ -2,7 +2,7 @@ import httpx
 import os
 from dotenv import load_dotenv
 
-load_dotenv(verbose=True)
+load_dotenv(dotenv_path="../.env", verbose=True)
 
 client = httpx.Client()
 
